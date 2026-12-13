@@ -1,0 +1,26 @@
+{
+  "slug": "med-bit-2025-proje-tanitim-videosu",
+  "title": "2025 TEKNOFEST - MEDBİT",
+  "url": "https://www.youtube.com/watch?v=CQM-0xnu0M0",
+  "channel": "Rumeysa Amak",
+  "publish_date": "2025-09-17",
+  "duration": "01:30",
+  "related_years": [
+    2025
+  ],
+  "related_project_ids": [
+    "2025-final-16-medbit"
+  ],
+  "summary": "TEKNOFEST 2025 Blokzincir Finalisti (16.) Med-Bit projesinin tanıtım videosu. Cüzdan imzasıyla giriş (SIWE), 4 yapay zeka hastalık teşhis modeli, homomorfik şifreleme, ZKP ile doktor yetkinlik doğrulaması, GVT token mekanizması ve DAO yönetişimini özetliyor.",
+  "key_quotes": [
+    "Veriler homomorfik şifreleme ile uçtan uca korunur. Hekim ZKP teknolojisiyle kimliğini ispatlayarak sisteme kayıt olur.",
+    "GVT token mekanizmasıyla hastaların verileri güvenle doktor paneline aktarılır; DAO tabanlı yapısıyla topluluk yönetişimi sağlar."
+  ],
+  "key_takeaways": {
+    "problem_selection": "Sağlık verisi mahremiyetini koruyarak yapay zeka tabanlı ön teşhis ve uzman doktor onayı sağlamak.",
+    "why_blockchain": "SIWE cüzdan kimliği, ZKP ile hekim doğrulaması, token teşvik mekanizması ve DAO.",
+    "jury_questions": "Kamuya açık kayıtlarda doğrulanamadı (tanıtım videosu).",
+    "odr_ktr_presentation_tips": "Kısa ve net ürün akışı videosu hazırlamak (çalışan arayüzü + mimari kavramları 90 saniyede göstermek)."
+  },
+  "raw_transcript": "Medbit hasta verilerini güvenli şekilde işleyen ve yapay zeka ile hastalık teşhisi sunan yeni nesil bir sağlık\nplatformudur. Kullanıcılar ve cüzdan imzasıyla kolayca kayıt olur ve dört farklı yapay zeka destekli hastalık\ntespit modeline erişir. Örneğin diyabet testinde kan tahlili verilerini girer ve sonuç estetik anlaşılır biçimde\ngörüntülenir. Dilerse doktor sor butonuyla uzman desteği de alabilir. Tüm bu süreçte veriler homomorfik şifreleme,\nise güvenliği ve blangı ile uçtan uca korunur.\nMedbit yalnızca kullanıcıya değil doktorlara da özel bir panel sunar. Bu panelde süreç tamamen güvenli şekilde\nişler. Hekim Zekapa teknolojisiyle kimliğini ispatlayarak sisteme kayıt olur. Böylece yetkinliği doğrulanır.\nArdından GVT token mekanizmasıyla hastaların verileri güvenle doktor paneline aktarılır. Doktor kan tahlili değerlerini detaylı biçimde inceler.\nDeğerlendirmesini yapar ve sonucu doğrudan kullanıcının profiline iletir.\nBöylece güvenli, hızlı ve şeffaf bir etkileşim sağlanır. Medbit'te kullanıcılar profil sayfalarında hem yapay zeka hem de doktor sonuçlarını görüntüler, geçmiş testlerine erişir.\nAyrıca sistem merkeziyetsiz otonom organizasyon tabanlı yapısıyla kullanıcıların öneri sunmasına, oy vermesine ve doktor sorgusu yapmasına\nimkan tanır. Böylece Medbit güvenli, şeffaf ve topluluk tarafından yönetilen yeni nesil bir sağlık ekosistemi sunar.\nTık"
+}
