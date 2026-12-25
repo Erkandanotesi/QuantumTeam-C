@@ -1,0 +1,145 @@
+{
+  "protocol_version": "1.0",
+  "setup_time": "2026-12-20T16:12:39+03:00",
+  "debate_start_time": "2026-12-20T18:13:00+03:00",
+  "deadline_time": "2026-12-20T19:13:00+03:00",
+  "completed_at": "2026-12-20T18:45:01+03:00",
+  "timer_adjusted_reason": "Internet kesintisi (16:19-18:13) nedeniyle kullanici talimatiyla 60 dakikalik gercek tartisma suresi 18:13 -> 19:13 olarak guncellendi.",
+  "duration_minutes": 60,
+  "current_round": 6,
+  "next_turn": "BITTI",
+  "status": "COMPLETED",
+  "active_idea_id": "F-02",
+  "active_idea_title": "ZırhZK (ExploitZK) — Hibrit KEM-DEM, B_proof == B_commit Çapalı 3-Fazlı Adil Takas ve EIP-658 Uyumlu Blok-Sonu Yetkisiz-İhlal Clawback Sunan zkVM Akıllı Sözleşme Hata Ödülü & Otomatik-Süreli Devre Kesici Protokolü",
+  "active_idea_version": "v4.1",
+  "last_completed_file": "FINAL-RAPOR.md",
+  "consecutive_weak_counters": 0,
+  "weak_counter_warning_issued": false,
+  "pivot_count": 1,
+  "termination_reason": "AJAN_B_VERDICT_GUC_TUKENDI_ONAY",
+  "history": [
+    {
+      "round": 1,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-01-ajan-a.md",
+      "idea_id": "F-01",
+      "idea_version": "v1.0",
+      "action": "INITIAL_PROPOSAL",
+      "timestamp": "2026-12-20T16:12:39+03:00"
+    },
+    {
+      "round": 1,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-01-ajan-b.md",
+      "idea_id": "F-01",
+      "idea_version": "v1.0",
+      "action": "COUNTER_ARGUMENT_REJECT",
+      "verdict": "RED_3_FATAL_4_CIDDI_1_ORTA",
+      "timestamp": "2026-12-20T16:17:24+03:00"
+    },
+    {
+      "round": 2,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-02-ajan-a.md",
+      "idea_id": "F-02",
+      "idea_version": "v1.0",
+      "action": "FULL_PIVOT_AFTER_STRONG_COUNTERS",
+      "timestamp": "2026-12-20T18:14:00+03:00"
+    },
+    {
+      "round": 2,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-02-ajan-b.md",
+      "idea_id": "F-02",
+      "idea_version": "v1.0",
+      "action": "COUNTER_ARGUMENT_CONDITIONAL_REJECT",
+      "verdict": "KOSULLU_RED_3_FATAL_4_CIDDI_1_ORTA",
+      "timestamp": "2026-12-20T18:18:23+03:00"
+    },
+    {
+      "round": 3,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-03-ajan-a.md",
+      "idea_id": "F-02",
+      "idea_version": "v2.0",
+      "action": "MAJOR_PROTOCOL_UPGRADE_LOCK_BEFORE_CIPHERTEXT",
+      "timestamp": "2026-12-20T18:22:49+03:00"
+    },
+    {
+      "round": 3,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-03-ajan-b.md",
+      "idea_id": "F-02",
+      "idea_version": "v2.0",
+      "action": "COUNTER_ARGUMENT_REFINEMENT_REQUIRED",
+      "verdict": "ILERLEME_VAR_2_FATAL_4_CIDDI_KALDI",
+      "timestamp": "2026-12-20T18:25:58+03:00"
+    },
+    {
+      "round": 4,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-04-ajan-a.md",
+      "idea_id": "F-02",
+      "idea_version": "v3.0",
+      "action": "HARDENING_HYBRID_KEM_DEM_AND_ANTI_DOUBLE_DIP",
+      "timestamp": "2026-12-20T18:29:06+03:00"
+    },
+    {
+      "round": 4,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-04-ajan-b.md",
+      "idea_id": "F-02",
+      "idea_version": "v3.0",
+      "action": "COUNTER_ARGUMENT_NEAR_APPROVAL",
+      "verdict": "ONAYA_COK_YAKIN_1_FATAL_2_CIDDI_1_ORTA",
+      "timestamp": "2026-12-20T18:32:31+03:00"
+    },
+    {
+      "round": 5,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-05-ajan-a.md",
+      "idea_id": "F-02",
+      "idea_version": "v4.0",
+      "action": "FINAL_HARDENING_ENDOFBLOCK_FRAUD_AND_COFACTOR_CLEARED_KEM",
+      "timestamp": "2026-12-20T18:36:01+03:00"
+    },
+    {
+      "round": 5,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-05-ajan-b.md",
+      "idea_id": "F-02",
+      "idea_version": "v4.0",
+      "action": "COUNTER_ARGUMENT_FINAL_SURGICAL_FIXES",
+      "verdict": "ONAYA_1_ADIM_1_FATAL_2_CIDDI_CERRAHI",
+      "timestamp": "2026-12-20T18:38:56+03:00"
+    },
+    {
+      "round": 6,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-06-ajan-a.md",
+      "idea_id": "F-02",
+      "idea_version": "v4.1",
+      "action": "SURGICAL_FINALIZATION_V4_1",
+      "timestamp": "2026-12-20T18:41:19+03:00"
+    },
+    {
+      "round": 6,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-06-ajan-b.md",
+      "idea_id": "F-02",
+      "idea_version": "v4.1",
+      "action": "FINAL_APPROVAL_GUC_TUKENDI",
+      "verdict": "VERDICT: GUC_TUKENDI / ONAY",
+      "timestamp": "2026-12-20T18:43:19+03:00"
+    },
+    {
+      "round": 6,
+      "agent": "AJAN_A",
+      "file": "FINAL-RAPOR.md",
+      "idea_id": "F-02",
+      "idea_version": "v4.1",
+      "action": "FINAL_REPORT_AND_COMPLETION",
+      "timestamp": "2026-12-20T18:45:01+03:00"
+    }
+  ]
+}

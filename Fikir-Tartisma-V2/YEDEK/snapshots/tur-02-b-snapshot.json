@@ -1,0 +1,20 @@
+{
+  "snapshot_for": "v2-tur-02-ajan-b",
+  "saved_at": "2026-12-20T19:04:44+03:00",
+  "protocol_version": "2.0",
+  "setup_time": "2026-12-20T18:51:48+03:00",
+  "debate_start_time": "2026-12-20T18:58:23+03:00",
+  "deadline_time": "2026-12-20T19:18:23+03:00",
+  "duration_minutes": 20,
+  "current_round": 2,
+  "next_turn": "AJAN_A",
+  "status": "ACTIVE",
+  "active_idea_id": "G-02",
+  "active_idea_version": "v1.0",
+  "verdict": "RED",
+  "fatal_count": 4,
+  "serious_count": 3,
+  "medium_count": 1,
+  "consecutive_weak_counters": 0,
+  "pivot_count": 1
+}

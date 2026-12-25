@@ -1,0 +1,106 @@
+{
+  "protocol_version": "2.0",
+  "setup_time": "2026-12-20T18:51:48+03:00",
+  "debate_start_time": "2026-12-20T18:58:23+03:00",
+  "deadline_time": "2026-12-20T19:18:23+03:00",
+  "completed_at": "2026-12-20T19:14:25+03:00",
+  "duration_minutes": 20,
+  "current_round": 4,
+  "next_turn": "BITTI",
+  "status": "COMPLETED",
+  "active_idea_id": "G-02",
+  "active_idea_title": "Sıfırİz (TemizAğ-ZK) — VOPRFBindProof Bağlı Threshold Blind-VOPRF, Nokta-ElGamal MPC, Depth-20 IMT (In-Place Tombstone) ve İzinsiz Rehabilitasyon Sunan Gözetimsiz 16+ Çocuk Güvenliği & Çapraz-Platform Dolandırıcı Kalkanı",
+  "active_idea_version": "v2.1",
+  "last_completed_file": "FINAL-RAPOR.md",
+  "consecutive_weak_counters": 0,
+  "weak_counter_warning_issued": false,
+  "pivot_count": 1,
+  "termination_reason": "AJAN_B_GUC_TUKENDI_ONAY",
+  "history": [
+    {
+      "round": 1,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-01-ajan-a.md",
+      "idea_id": "G-01",
+      "idea_version": "v1.0",
+      "action": "INITIAL_PROPOSAL",
+      "timestamp": "2026-12-20T18:51:48+03:00"
+    },
+    {
+      "round": 1,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-01-ajan-b.md",
+      "idea_id": "G-01",
+      "idea_version": "v1.0",
+      "action": "RED_TEAM_CRITIQUE",
+      "verdict": "RED",
+      "timestamp": "2026-12-20T18:58:23+03:00"
+    },
+    {
+      "round": 2,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-02-ajan-a.md",
+      "idea_id": "G-02",
+      "idea_version": "v1.0",
+      "action": "FULL_PIVOT_EVERYDAY_LIFE_SIFIRIZ",
+      "timestamp": "2026-12-20T19:01:53+03:00"
+    },
+    {
+      "round": 2,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-02-ajan-b.md",
+      "idea_id": "G-02",
+      "idea_version": "v1.0",
+      "action": "RED_TEAM_CRITIQUE",
+      "verdict": "RED",
+      "timestamp": "2026-12-20T19:04:44+03:00"
+    },
+    {
+      "round": 3,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-03-ajan-a.md",
+      "idea_id": "G-02",
+      "idea_version": "v2.0",
+      "action": "HARDENING_VOPRF_POINT_ELGAMAL_IMT_PERMISSIONLESS",
+      "timestamp": "2026-12-20T19:06:29+03:00"
+    },
+    {
+      "round": 3,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-03-ajan-b.md",
+      "idea_id": "G-02",
+      "idea_version": "v2.0",
+      "action": "RED_TEAM_CRITIQUE",
+      "verdict": "CONDITIONAL_RED",
+      "timestamp": "2026-12-20T19:09:41+03:00"
+    },
+    {
+      "round": 4,
+      "agent": "AJAN_A",
+      "file": "turlar/tur-04-ajan-a.md",
+      "idea_id": "G-02",
+      "idea_version": "v2.1",
+      "action": "SURGICAL_FINALIZATION_V2_1",
+      "timestamp": "2026-12-20T19:11:37+03:00"
+    },
+    {
+      "round": 4,
+      "agent": "AJAN_B",
+      "file": "turlar/tur-04-ajan-b.md",
+      "idea_id": "G-02",
+      "idea_version": "v2.1",
+      "action": "FINAL_APPROVAL",
+      "verdict": "GUC_TUKENDI / ONAY",
+      "timestamp": "2026-12-20T19:13:20+03:00"
+    },
+    {
+      "round": 4,
+      "agent": "AJAN_A",
+      "file": "FINAL-RAPOR.md",
+      "idea_id": "G-02",
+      "idea_version": "v2.1",
+      "action": "FINAL_REPORT_AND_COMPLETION",
+      "timestamp": "2026-12-20T19:14:25+03:00"
+    }
+  ]
+}

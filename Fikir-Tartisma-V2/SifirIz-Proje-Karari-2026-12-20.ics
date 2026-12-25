@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuantumTeam//SifirIz Proje Karari//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sifiriz-karar-20261220@quantumteam
+DTSTAMP:20261220T161425Z
+DTSTART;TZID=Europe/Istanbul:20261220T193000
+DTEND;TZID=Europe/Istanbul:20261220T203000
+SUMMARY:QuantumTeam TEKNOFEST Proje Karari: SifirIz (TemizAg-ZK)
+DESCRIPTION:Gundelik hayata dokunan (16+ cocuk guvenligi + capraz-platform dolandirici/ban-evasion engelleme), gercekten zincir ustu gerektiren (Threshold Blind-VOPRF + Nokta-ElGamal MPC + Depth-20 IMT + Izinsiz Mahkeme/TTL Silmesi) onayli proje fikri: SifirIz (G-02 v2.1).\n\nDetayli Rapor: D:\Dosyalar\Projects\QuantumTeam\Fikir-Tartisma-V2\FINAL-RAPOR.md
+LOCATION:QuantumTeam Calisma Alani
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

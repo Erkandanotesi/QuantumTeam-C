@@ -1,0 +1,16 @@
+{
+  "snapshot_for": "v2-final-completed",
+  "saved_at": "2026-12-20T19:14:25+03:00",
+  "protocol_version": "2.0",
+  "setup_time": "2026-12-20T18:51:48+03:00",
+  "debate_start_time": "2026-12-20T18:58:23+03:00",
+  "deadline_time": "2026-12-20T19:18:23+03:00",
+  "completed_at": "2026-12-20T19:14:25+03:00",
+  "current_round": 4,
+  "next_turn": "BITTI",
+  "status": "COMPLETED",
+  "active_idea_id": "G-02",
+  "active_idea_version": "v2.1",
+  "pivot_count": 1,
+  "termination_reason": "AJAN_B_GUC_TUKENDI_ONAY"
+}

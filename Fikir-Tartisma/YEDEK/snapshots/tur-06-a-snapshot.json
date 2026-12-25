@@ -1,0 +1,16 @@
+{
+  "snapshot_for": "tur-06-ajan-a",
+  "saved_at": "2026-12-20T18:41:19+03:00",
+  "protocol_version": "1.0",
+  "setup_time": "2026-12-20T16:12:39+03:00",
+  "debate_start_time": "2026-12-20T18:13:00+03:00",
+  "deadline_time": "2026-12-20T19:13:00+03:00",
+  "duration_minutes": 60,
+  "current_round": 6,
+  "next_turn": "AJAN_B",
+  "status": "ACTIVE",
+  "active_idea_id": "F-02",
+  "active_idea_version": "v4.1",
+  "consecutive_weak_counters": 0,
+  "pivot_count": 1
+}

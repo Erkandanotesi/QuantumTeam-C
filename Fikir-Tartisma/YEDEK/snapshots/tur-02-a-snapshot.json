@@ -1,0 +1,17 @@
+{
+  "snapshot_for": "tur-02-ajan-a",
+  "saved_at": "2026-12-20T18:14:00+03:00",
+  "protocol_version": "1.0",
+  "setup_time": "2026-12-20T16:12:39+03:00",
+  "debate_start_time": "2026-12-20T18:13:00+03:00",
+  "deadline_time": "2026-12-20T19:13:00+03:00",
+  "timer_adjusted_reason": "Internet kesintisi (16:19-18:13) nedeniyle kullanici talimatiyla 60 dakikalik gercek tartisma suresi 18:13 -> 19:13 olarak guncellendi.",
+  "duration_minutes": 60,
+  "current_round": 2,
+  "next_turn": "AJAN_B",
+  "status": "ACTIVE",
+  "active_idea_id": "F-02",
+  "active_idea_version": "v1.0",
+  "consecutive_weak_counters": 0,
+  "pivot_count": 1
+}

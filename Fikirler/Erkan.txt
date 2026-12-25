@@ -1,0 +1,37 @@
+Kamu, Vakıf & Eğitim Hizmetleri: KVKK Uyumlu, Torpil-İmkânsız ZK + VRF Kura, Burs ve Kontenjan Dağıtım Protokolü
+(Alan: Kamusal Şeffaflık, Vakıf/Üniversite Yönetimi, Çekilişler — TEKNOFEST temaları: Mahremiyet, Kriptoloji)
+
+Ne yapar? 
+Türkiye’de burslar, sosyal yardımlar, belediye/TOKİ kuraları, üniversite yurt/kurs kontenjanları ve marka çekilişlerinde iki zıt sorun vardır:
+Kapalı yapılırsa herkes "Torpil var, liste sonradan değiştirildi" diye güvensizlik duyar.
+Başvuru listesi herkese açık yayınlanırsa KVKK ihlal edilir (kimse gelir durumunun, T.C. kimliğinin veya burs başvurusunun internette ifşa edilmesini istemez).
+
+
+
+
+
+Enerji & Akıllı Mobilite (DePIN): Elektrikli Araç (EV) Şarj Ağları İçin OCPP Tabanlı Anlık M2M Roaming & KWh Başına Ödeme Kanalı
+(Alan: Akıllı Mobilite, Enerji Altyapısı — TEKNOFEST temaları: Yüksek Başarımlı Ölçeklenebilir DLT, Uygulama Alanları)
+
+Ne yapar? Türkiye’de elektrikli araçlar hızla yayıldı ama sürücüler 40’tan fazla farklı şarj ağı uygulaması (Trugo, ZES, Eşarj, Beefull, Voltrun vb.) indirip hepsine ayrı ayrı bakiye/kart tanımlamak zorunda. Bu protokol, mevcut uluslararası OCPP 2.0.1 şarj standardının üzerine çalışan bir L2 Ödeme Kanalı (State Channel) takas katmanı kurar. Sürücü tek bir cüzdan/araç kimliğiyle herhangi bir operatörün istasyonuna kabloyu taktığında, her 0,1 kWh elektrik aktarıldıkça ödeme saniyeler içinde istasyon operatörüne akışkan (streaming) olarak kesinleşir.
+
+
+
+
+
+Afet, İklim & Gig-Ekonomi: zkTLS Doğrulamalı, Eksper Gerektirmeyen Parametrik Mikro-Sigorta Protokolü
+(Alan: InsurTech, Tarım, Şehir/Afet Ekonomisi — TEKNOFEST temaları: DeFi, Kriptoloji/Güvenlik)
+
+Ne yapar? Geleneksel sigorta şirketleri operasyon ve eksper maliyeti yüzünden küçük ve kısa vadeli riskleri sigortalamaz. Bu protokol; çiftçilerin 1 haftalık don/dolu riskini, moto-kuryelerin şiddetli fırtına/kar günlerindeki yevmiye kaybını veya küçük esnafın sel/deprem anındaki acil nakit ihtiyacını haftalık mikro-poliçelerle güvenceye alır. Hasar tespiti insan eksperle değil; resmi meteoroloji, uydu (ESA Copernicus) veya AFAD verilerinin zkTLS (Web Proof) ile kriptografik olarak doğrulanmasıyla yapılır ve tazminat saniyeler içinde otomatik ödenir.
+
+
+
+
+
+AdilSıra-ZK
+Gündelik Hayat Acısı: Türkiye'de herkesin yaşadığı iki dev sorun — vize randevularının (VFS/iDATA) ve konser/maç biletlerinin açıldığı saniyede bot çeteleri + içerideki kayırmalarla süpürülüp 5–10 katına karaborsaya düşmesi.
+Çözüm: Vatandaş cebindeki çipli pasaportunu / e-Kimliğini telefonun arkasına (NFC) dokunduruyor → kimlik bilgisi telefondan çıkmadan ZK ispatı üretiliyor → botlar sıfırlanıyor, aracı kurum içeriden kimseye gizlice slot kayıramıyor, gidemeyen ise biletini karaborsaya satamayıp resmi fiyatıyla sıradaki gerçek insana otomatik devrediyor.
+
+
+
+
